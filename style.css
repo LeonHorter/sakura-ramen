@@ -1,0 +1,380 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: #000000;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+}
+
+header {
+    height: 112px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 96px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 80px;
+    font-weight: bold;
+    color: #9F0908;
+    text-transform: uppercase;
+    margin: 0;
+    margin-bottom: 64px;
+}
+
+h3 {
+    font-size: 56px;
+    font-weight: 700;
+    font-family: "Economica", sans-serif;
+    margin: 0;
+}
+
+footer {
+    height: 144px;
+    background-color: #0A141E;
+    display: flex;
+    align-items: center;
+}
+
+#hero {
+    background-image: url("./img/1_hero/JPG/hero_bg.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: bottom;
+    color: white;
+}
+
+#how_to_order img {
+    width: 128px;
+}
+
+#our_menu {
+    background-image: url("img/3_section_our_menu/JPG/section_our_menu_bg.jpg");
+    background-size: cover;
+}
+
+#find_us_at {
+    padding-top: 120px;
+}
+
+#hero,
+#how_to_order,
+#our_menu,
+#find_us_at {
+    text-align: center;
+}
+
+.padding-left-right {
+    padding-left: 160px;
+    padding-right: 160px;
+}
+
+.padding-top-bottom {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.text-btn:hover {
+    color: #9F0908;
+}
+
+.sakura_logo {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+}
+
+.tel-btn {
+    background-color: #9F0908;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: solid;
+    border-radius: 16px;
+    display: inline-flex;
+}
+
+.tel-btn img {
+    margin-right: 8px;
+}
+
+.tel-btn:hover {
+    background-color: #c11515;
+}
+
+.icon_section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.icon_section_element {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.dishes {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.menu_section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+}
+
+.menu_section img {
+    width: 352px;
+    height: 352px;
+    object-fit: cover;
+}
+
+.menu_section_right {
+    flex-direction: row-reverse;
+}
+
+.menu_section th {
+    font-size: 56px;
+    font-weight: 700;
+    font-family: "Economica", sans-serif;
+    text-align: left;
+    padding-bottom: 16px;
+}
+
+.menu_section td {
+    font-size: 32px;
+    font-weight: bold;
+    color: #675E54;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+}
+
+.menu_section tr td:first-child {
+    width: 350px;
+}
+
+.small_margin_bottom {
+    margin-bottom: 8px;
+}
+
+.adress {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 64px;
+}
+
+.map {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+.footer-logo {
+    height: 44px;
+}
+
+.footer-logo-mobile {
+    display: none;
+}
+
+.footer-links {
+    display: flex;
+    flex: 1;
+    justify-content: end;
+    gap: 16px;
+}
+
+.footer-links img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+@media(max-width: 1280px) {
+    body {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 72px;
+    }
+
+    h2 {
+        font-size: 64px;
+        margin-bottom: 48px;
+    }
+
+    h3 {
+        font-size: 32px;
+    }
+
+    #how_to_order img {
+        width: 112px;
+    }
+
+    #find_us_at {
+        padding-top: 96px;
+    }
+
+    .padding-left-right {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .padding-top-bottom {
+        padding-top: 96px;
+        padding-bottom: 96px;
+    }
+
+    .text-btn {
+        display: none;
+    }
+
+    .icon_section_element {
+        gap: 8px;
+    }
+
+    .dishes {
+        gap: 32px;
+    }
+
+    .menu_section {
+        gap: 24px;
+    }
+
+    .menu_section th {
+        font-size: 32px;
+    }
+
+    .menu_section td {
+        font-size: 24px;
+    }
+
+    .adress {
+        margin-bottom: 48px;
+    }
+
+    .footer-logo-mobile {
+        display: none;
+    }
+}
+
+@media(max-width: 767px) {
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        height: 64px;
+    }
+
+    h1 {
+        font-size: 44px;
+    }
+
+    h2 {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+
+    h3 {
+        font-size: 32px;
+    }
+
+    footer {
+        height: 86px;
+    }
+
+    #find_us_at {
+        padding-top: 72px;
+    }
+
+    .sakura_logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .padding-left-right {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .padding-top-bottom {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .icon_section {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .menu_section {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .menu_section img {
+        width: 343px;
+        height: 343px;
+    }
+
+    .menu_section th {
+        padding-bottom: 8px;
+    }
+
+    .adress {
+        margin-bottom: 40px;
+    }
+
+    .footer-logo {
+        display: none;
+    }
+
+    .footer-logo-mobile {
+        display: block;
+        height: 40px;
+    }
+
+    .footer-links img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+@media(max-width: 374px) {
+    .menu_section img {
+        width: 100%;
+        height: 100%;
+    }
+}
